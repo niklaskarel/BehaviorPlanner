@@ -1,0 +1,22 @@
+# Build output
+build/
+out/
+
+# ROS 2 (colcon)
+install/
+log/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+
+# CLion
+.idea/
+cmake-build-*/
+
+# VS Code
+.vscode/
+
+# Local CMake presets
+CMakeUserPresets.json
